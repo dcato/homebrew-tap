@@ -1,8 +1,8 @@
 # Homebrew Cask。scripts/release.sh が version と sha256 を書き換えて tap（dcato/homebrew-tap）に置く。
 # ここを直接編集した場合も、次のリリースで tap に反映される。
 cask "flippy-viewer" do
-  version "0.4.0"
-  sha256 "815f8857f1a0d157c85a370ea4a7f6490466eedc0b51a4194a5ce1b2c517a761"
+  version "0.5.0"
+  sha256 "9f4aba5b22944b1fd77f637cb25aad93e7524c342415c4befabf19c3ed41e260"
 
   url "https://github.com/dcato/flippy-viewer/releases/download/v#{version}/flippy-viewer-#{version}-arm64.zip"
   name "Flippy Viewer"
